@@ -3893,7 +3893,7 @@ export const SimulationCanvas = () => {
     <div className="min-h-screen bg-background">
       {/* Header Controls */}
       <header className="border-b bg-card px-6 py-3 flex items-center gap-3">
-        <h1 className="text-lg font-semibold mr-4">Arduino Light Lab</h1>
+        <h1 className="text-lg font-semibold mr-4">Arduino Light Lab – Online Virtual Electronics</h1>
         <Button
           size="icon"
           variant={isSimulating ? "destructive" : "default"}
