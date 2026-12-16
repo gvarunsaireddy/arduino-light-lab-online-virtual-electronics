@@ -1,73 +1,25 @@
-# Welcome to your Lovable project
+# Arduino Light Lab – Online Virtual Electronics
 
-## Project info
+A functional web-based electronics simulation platform enabling students to practice, build, and test virtual Arduino circuits online.
 
-**URL**: https://lovable.dev/projects/8dfd8559-59f6-4309-a84e-369cd7e8a718
+## Features
+- Visual circuit canvas with drag-and-drop components and interactive wire routing
+- Built-in Arduino code editor and AVR hardware simulation (`avr8js`)
+- Support for LEDs, resistors, servo motors, 16x2 LCD, OLED 128x64, ultrasonic, and turbidity sensors
+- Project save/load support via Express.js and MongoDB backend
 
-## How can I edit this code?
+## Tech Stack
+- **Frontend:** React.js, TypeScript, JavaScript, Vite, Tailwind CSS, shadcn-ui, HTML, CSS
+- **Backend:** Node.js, Express.js, MongoDB (Mongoose), Arduino CLI compiler integration
 
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/8dfd8559-59f6-4309-a84e-369cd7e8a718) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+## Getting Started
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+# Install frontend dependencies
+npm install
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Start frontend dev server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/8dfd8559-59f6-4309-a84e-369cd7e8a718) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+For backend setup, see [backend/README.md](./backend/README.md).

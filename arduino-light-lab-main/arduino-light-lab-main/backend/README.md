@@ -1,4 +1,4 @@
-# Arduino Light Lab - Backend API
+# Arduino Light Lab – Online Virtual Electronics (Backend API)
 
 Backend server for persisting Arduino circuits to MongoDB database.
 
